@@ -1,1 +1,3 @@
-* https://medium.freecodecamp.org/patterns-for-using-react-with-statechart-based-state-machines-33e6ab754605
+* [Patterns for using React with Statechart-based state machines](https://medium.freecodecamp.org/patterns-for-using-react-with-statechart-based-state-machines-33e6ab754605)
+* [[Workshop docs] States,_Actions,_&_Activities](https://www.omg.org/news/meetings/workshops/presentations/eai_2001/tutorial_monday/tockey_tutorial/6-States,_Actions,_&_Activities.pdf) by OMGⓇ 
+* [UML specification](https://www.omg.org/spec/UML/#docs-normative-supporting) by OMGⓇ (See section **14.2.4 Notation**)
