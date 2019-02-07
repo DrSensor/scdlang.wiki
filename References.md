@@ -1,0 +1,1 @@
+* https://medium.freecodecamp.org/patterns-for-using-react-with-statechart-based-state-machines-33e6ab754605
