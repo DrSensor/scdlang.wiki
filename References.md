@@ -5,3 +5,6 @@
 ---
 ## CLI ideas
 - [**fx**: a command-line JSON processing tool](https://github.com/antonmedv/fx)
+---
+## Idiom and Design Patterns
+- [Elegant APIs in Rust](https://deterministic.space/elegant-apis-in-rust.html#what-makes-an-api-elegant)
