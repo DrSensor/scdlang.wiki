@@ -1,1 +1,1 @@
-- [**Contributor Guide**](https://github.com/DrSensor/scdlang/wiki/Technical-Guide)
+- [**Contributor Guide**](https://github.com/DrSensor/scdlang/wiki/_-Technical-Guide-_)
