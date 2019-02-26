@@ -1,1 +1,1 @@
-- https://github.com/casey/just
+- [**Contributor Guide**](https://github.com/DrSensor/scdlang/wiki/Technical-Guide)
