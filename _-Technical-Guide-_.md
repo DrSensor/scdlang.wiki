@@ -1,4 +1,4 @@
-This project is structured as polyglot monorepo. It uses (justfile)[https://github.com/casey/just] to define the common task which run all language-specific tasks. For tasks that are specific to some programming language, it will use their own. For example:
+This project is structured as polyglot monorepo. It uses [Justfile](https://github.com/casey/just) to define the common task which runs all language-specific tasks and [watchexec](https://github.com/watchexec/watchexec) to run a task on file change. For tasks that are specific to some programming language, it will use their own. For example:
 
 | Language | CLI | Config File |
 |--|--|--|
