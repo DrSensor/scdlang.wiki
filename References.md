@@ -7,7 +7,7 @@
 - [**fx**: a command-line JSON processing tool](https://github.com/antonmedv/fx)
 ---
 ## Template Engine ideas
-- [ramhorns](https://github.com/maciejhirsz/ramhorns)
+- [**ramhorns**: loads and processes templates at runtime](https://github.com/maciejhirsz/ramhorns)
 ---
 ## Idiom and Design Patterns
 - [Elegant APIs in Rust](https://deterministic.space/elegant-apis-in-rust.html#what-makes-an-api-elegant)
