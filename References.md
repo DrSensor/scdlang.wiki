@@ -11,3 +11,6 @@
 ---
 ## Idiom and Design Patterns
 - [Elegant APIs in Rust](https://deterministic.space/elegant-apis-in-rust.html#what-makes-an-api-elegant)
+---
+### Things to consider
+- [don't use yarn](https://github.com/yarnpkg/yarn/issues/5097#issuecomment-469302910)
