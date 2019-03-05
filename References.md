@@ -11,6 +11,8 @@
 ---
 ## Idiom and Design Patterns
 - [Elegant APIs in Rust](https://deterministic.space/elegant-apis-in-rust.html#what-makes-an-api-elegant)
+- [example statemachine in rustembedded](https://github.com/ferrous-systems/cobs.rs/blob/streaming/src/lib.rs#L170-L206)
+- [C++ Statecharts Library represented using protobuf syntax](https://github.com/google/statechart)
 ---
 ### Things to consider
 - [don't use yarn](https://github.com/yarnpkg/yarn/issues/5097#issuecomment-469302910)
