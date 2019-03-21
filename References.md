@@ -3,6 +3,9 @@
 * [[Workshop docs] States,_Actions,_&_Activities](https://www.omg.org/news/meetings/workshops/presentations/eai_2001/tutorial_monday/tockey_tutorial/6-States,_Actions,_&_Activities.pdf) by OMGⓇ 
 * [UML specification](https://www.omg.org/spec/UML/#docs-normative-supporting) by OMGⓇ (See section **14.2.4 Notation**)
 ---
+## Semantics Structure
+* [Object Grammars: Compositional & Bidirectional Mapping Between Text and Graphs](http://www.cs.utexas.edu/~wcook/Drafts/2012/ensogrammars.pdf)
+---
 ## CLI ideas
 - [**fx**: a command-line JSON processing tool](https://github.com/antonmedv/fx)
 ---
