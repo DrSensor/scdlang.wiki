@@ -18,4 +18,4 @@
 - [C++ Statecharts Library represented using protobuf syntax](https://github.com/google/statechart)
 ---
 ### Things to consider
-- [don't use yarn](https://github.com/yarnpkg/yarn/issues/5097#issuecomment-469302910)
+- [don't use yarn](https://github.com/yarnpkg/yarn/issues/5097#issuecomment-469302910), maybe use pnpm instead
