@@ -5,6 +5,7 @@
 ---
 ## Semantics Structure
 * [Object Grammars: Compositional & Bidirectional Mapping Between Text and Graphs](http://www.cs.utexas.edu/~wcook/Drafts/2012/ensogrammars.pdf)
+* [Enso-lang Presentation](http://enso-lang.org/blog/2012/07/18/presentations-on-enso/) see slide 26
 ---
 ## CLI ideas
 - [**fx**: a command-line JSON processing tool](https://github.com/antonmedv/fx)
