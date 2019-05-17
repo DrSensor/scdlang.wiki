@@ -3,3 +3,6 @@
 
 ## Rust
 - [Typestate Programming](https://docs.rust-embedded.org/book/static-guarantees/design-contracts.html#type-states)
+
+## Python
+- 🕵[Custom Imports](https://pymotw.com/3/sys/imports.html#custom-importers)
