@@ -6,3 +6,6 @@
 
 ## Python
 - 🕵[Custom Imports](https://pymotw.com/3/sys/imports.html#custom-importers)
+
+## WebAssembly
+- 🕵[wasm serializer & deserializer](https://github.com/paritytech/parity-wasm)
