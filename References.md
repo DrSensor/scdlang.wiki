@@ -18,5 +18,8 @@
 - [example statemachine in rustembedded](https://github.com/ferrous-systems/cobs.rs/blob/streaming/src/lib.rs#L170-L206)
 - [C++ Statecharts Library represented using protobuf syntax](https://github.com/google/statechart)
 ---
+### Compiler/Transpiler design
+- [incremental compilation](https://blog.rust-lang.org/2016/09/08/incremental.html)
+---
 ### Things to consider
 - [don't use yarn](https://github.com/yarnpkg/yarn/issues/5097#issuecomment-469302910), maybe use pnpm instead
