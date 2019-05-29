@@ -11,4 +11,5 @@ For the event name, the event must answer this question:
 ...
 
 #### Resource management
-> just use State Management library
+- utilize State Management library **or**
+- rely heavily on (invoke/spawn)services and actions
