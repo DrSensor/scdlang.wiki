@@ -10,6 +10,6 @@ For the event name, the event must answer this question:
 #### Manage system process
 ...
 
-#### Resource management
+#### Manage resources or data
 - utilize State Management library **or**
 - rely heavily on invoking/spawning services and calling actions
