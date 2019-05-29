@@ -12,4 +12,4 @@ For the event name, the event must answer this question:
 
 #### Resource management
 - utilize State Management library **or**
-- rely heavily on (invoke/spawn)services and actions
+- rely heavily on invoking/spawning services and calling actions
