@@ -3,12 +3,19 @@ When designing a State Machine, you need to know the purpose. Each State Machine
 ## State Machine for...
 
 #### Manage users workflow
-For the event name, the event must answer this question:
-1. What is the event? (Answer: _pay_)
-2. How to trigger it? (Answer: _by clicking the button_ or _hit the enter key_)
+- When the element name of the State Machine similar to each other:
+  - Rename the state as past tense when it has the same name as event
+- For the event name, the name must answer this question:
+  1. What is the event? (Answer: _pay_)
+  2. How to trigger it? (Answer: _by clicking the button_ or _hit the enter key_)
 
-#### Manage system process
-...
+#### Manage system processes
+- Always think about how the system can recover from failure
+- Usually, they use self (loop) and backward transition to recover from failure
+
+#### Creating deterministic A.I
+- use Behaviour Tree ([HSFM & Behaviour Tree](https://web.stanford.edu/class/cs123/lectures/CS123_lec08_HFSM_BT.pdf)) **or**
+- shape it as acyclic graph (no self or backward transition)
 
 #### Manage resources or data
 - utilize State Management library **or**
