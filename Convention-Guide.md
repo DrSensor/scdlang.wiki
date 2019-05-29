@@ -11,4 +11,4 @@ For the event name, the event must answer this question:
 ...
 
 #### Resource management
-> just use State Management
+> just use State Management library
