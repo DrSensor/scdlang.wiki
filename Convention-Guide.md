@@ -4,7 +4,7 @@ When designing a State Machine, you need to know the purpose. Each State Machine
 
 #### Manage users workflow
 - When the element name of the State Machine similar to each other:
-  - Rename the state as past tense when it has the same name as the event. However, try to avoid this because not all world languages have a past tense verb
+  - Rename the state as past or continuous tense when it has the same name as the event. However, try to avoid this because not all world languages have a past or continuous tense verb
 - For the event name, the name must answer this question:
   1. What is the event? (Answer: _pay_)
   2. How to trigger it? (Answer: _by clicking the button_ or _hit the enter key_)
@@ -17,10 +17,10 @@ When designing a State Machine, you need to know the purpose. Each State Machine
 
 #### Creating deterministic A.I
 - use Behaviour Tree ([HSFM vs Behaviour Tree](https://web.stanford.edu/class/cs123/lectures/CS123_lec08_HFSM_BT.pdf)) **or**
-- shape it as acyclic graph (no self or backward transition)
+- shape it as an acyclic graph (no self or backward transition)
 
 #### Manage resources or data
 - utilize State Management library **or**
-- rely heavily on invoking/spawning services, calling actions, and assigning context
+- rely heavily on invoking/spawning services, calling actions, and assigning a context
 
 [Protocol Transition]: https://www.uml-diagrams.org/protocol-state-machine-diagrams.html
