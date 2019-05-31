@@ -21,6 +21,6 @@ When designing a State Machine, you need to know the purpose. Each State Machine
 
 #### Manage resources or data
 - utilize State Management library **or**
-- rely heavily on invoking/spawning services and calling actions
+- rely heavily on invoking/spawning services, calling actions, and assigning context
 
 [Protocol Transition]: https://www.uml-diagrams.org/protocol-state-machine-diagrams.html
