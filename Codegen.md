@@ -1,6 +1,7 @@
 ## Elixir
 - [GenStateMachine vs GenServer](https://potatosalad.io/2017/10/13/time-out-elixir-state-machines-versus-servers)
-- [[Talk by the author of GenStateMachine] Pretty state machine with gen_statem](https://youtu.be/KuZ_wp8W09U)
+- [Pretty state machine with gen_statem](https://youtu.be/KuZ_wp8W09U) (Talk by the author of GenStateMachine)
+- [Persistent connections with gen_statem](https://andrealeopardi.com/posts/connection-managers-with-gen_statem/)
 
 ## Rust
 - [Typestate Programming](https://docs.rust-embedded.org/book/static-guarantees/design-contracts.html#type-states)
