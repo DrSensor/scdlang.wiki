@@ -21,5 +21,5 @@
 ### Compiler/Transpiler design
 - [incremental compilation](https://blog.rust-lang.org/2016/09/08/incremental.html)
 ---
-### Things to consider
-- [don't use yarn](https://github.com/yarnpkg/yarn/issues/5097#issuecomment-469302910), maybe use pnpm instead
+### Language Server Protocol
+- [simple example of creating langserver for graphviz/dot](https://tomassetti.me/language-server-dot-visual-studio/)
