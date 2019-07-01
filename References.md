@@ -20,6 +20,7 @@
 ---
 ### Compiler/Transpiler design
 - [incremental compilation](https://blog.rust-lang.org/2016/09/08/incremental.html)
+- [Writing Good Compiler Error Messages](https://dev.to/calebmer/writing-good-compiler-error-messages-khc)
 ---
 ### Language Server Protocol
 - [simple example of creating langserver for graphviz/dot](https://tomassetti.me/language-server-dot-visual-studio/)
