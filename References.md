@@ -2,6 +2,8 @@
 * [How to visually design state in JavaScript](https://medium.freecodecamp.org/how-to-visually-design-state-in-javascript-3a6a1aadab2b)
 * [[Workshop docs] States,_Actions,_&_Activities](https://www.omg.org/news/meetings/workshops/presentations/eai_2001/tutorial_monday/tockey_tutorial/6-States,_Actions,_&_Activities.pdf) by OMGⓇ 
 * [UML specification](https://www.omg.org/spec/UML/#docs-normative-supporting) by OMGⓇ (See section **14.2.4 Notation**)
+* [state machine implemented in 7 differents front-end framework](https://www.infoq.com/articles/robust-user-interfaces-with-state-machines/)
+
 ---
 ## Semantics Structure
 * [Object Grammars: Compositional & Bidirectional Mapping Between Text and Graphs](http://www.cs.utexas.edu/~wcook/Drafts/2012/ensogrammars.pdf)
