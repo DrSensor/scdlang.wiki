@@ -6,3 +6,5 @@ while _a **symbol** is worth a **hundred** words_
 Keyboard is slower than pencil <br><br>
 Pencil is slower than thoughts
 ---
+> Wrong or badly implemented tests are always worse than no tests at all
+---
