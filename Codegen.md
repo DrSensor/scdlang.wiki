@@ -8,6 +8,7 @@
 
 ## Python
 - 🕵[Custom Imports](https://pymotw.com/3/sys/imports.html#custom-importers)
+- [Django FSM](https://github.com/viewflow/django-fsm)
 
 ## WebAssembly
 - 🕵[wasm serializer & deserializer](https://github.com/paritytech/parity-wasm)
