@@ -27,5 +27,6 @@
 ### Language Server Protocol
 - [simple example of creating langserver for graphviz/dot](https://tomassetti.me/language-server-dot-visual-studio/)
 ---
-## Good Contribution Guides
+## Build good docs
 - [**buildtracker** development guides](https://buildtracker.dev/docs/guides/development)
+- [Multi repository architecture documentation with Antora and ARC42](https://docs-as-co.de/news/multi-repo-arc42-antora-part1/)
