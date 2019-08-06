@@ -10,9 +10,10 @@
 * [Enso-lang Presentation](http://enso-lang.org/blog/2012/07/18/presentations-on-enso/) see slide 26
 ---
 ## CLI ideas
-- [**fx**: a command-line JSON processing tool](https://github.com/antonmedv/fx)
+- [**fx**: a command-line JSON processing tool](https://github.com/antonmedv/fx) (might be handy to build utilities for querying the statecharts declaration)
 ---
 ## Template Engine ideas
+> Can be used to provide general code generation just like [GraphWalker](https://graphwalker.github.io/cli-source/) cli
 - [**ramhorns**: loads and processes templates at runtime](https://github.com/maciejhirsz/ramhorns)
 ---
 ## Idiom and Design Patterns
