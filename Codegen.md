@@ -12,3 +12,4 @@
 
 ## WebAssembly
 - 🕵[wasm serializer & deserializer](https://github.com/paritytech/parity-wasm)
+- [JavaScript vs WebAssembly control flow](https://medium.com/leaningtech/solving-the-structured-control-flow-problem-once-and-for-all-5123117b1ee2)
