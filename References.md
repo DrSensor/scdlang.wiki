@@ -28,6 +28,7 @@
 ---
 ### Language Server Protocol
 - [simple example of creating langserver for graphviz/dot](https://tomassetti.me/language-server-dot-visual-studio/)
+- [Domain-Specific Languages in Theia](https://medium.com/@jan.koehnlein/domain-specific-languages-in-theia-8838aee1279)
 ---
 ## Build good docs
 - [**buildtracker** development guides](https://buildtracker.dev/docs/guides/development)
